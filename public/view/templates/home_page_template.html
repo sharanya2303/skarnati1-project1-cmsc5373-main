@@ -1,0 +1,67 @@
+<h1>Balance : $<span id="balance">100</span></h1>
+<div class="d-flex my-3">
+    <div id="dice-disp-end" class="bg-primary text-white rounded-circle d-flex justify-content-center align-items-center fs-2" style="width: 100px; height: 100px;">
+        ?
+    </div>
+</div>
+
+<div class="d-flex">
+    <label for="show-key" >Show Key:</label>
+    <input type="checkbox" id="show-key">
+    <div id="dice-disp" class="ms-3 text-danger"></div>
+</div>
+<div class="bg-primary text-white">
+    <p id="result" class="fs-4">Choose bet(s) and press[PLAY]</p>
+</div>
+<form id="bet-form">
+    <div class="mb-3">
+        <p class="fw-bold">Bet on Odd/Even (2x winnings)</p>
+        <div class="d-flex align-items-center">
+            <div class="form-check me-2">
+                <input type="radio" id="odd" name="odd/even" class="form-check-input" checked>
+                <label for="odd" class="form-check-label">odd</label>
+            </div>
+            <div class="form-check me-2">
+                <input type="radio" id="even" name="odd/even" class="form-check-input">
+                <label for="even" class="form-check-label">even</label>
+            </div>
+            
+            <select id="bet-amount-odd-even" class="form-select w-auto">
+                <option selected value="0">Select a bet amount</option>
+                <option value="10" >$10</option>
+                <option value="20">$20</option>
+                <option value="30">$30</option>
+            </select>
+        </div>
+    </div>
+
+    <div class="mb-3">
+        <p class="fw-bold">Bet on Range (3x winnings)</p>
+        <div class="d-flex align-items-center">
+            <div class="form-check me-2">
+                <input type="radio" id="1-2" name="range" class="form-check-input" checked>
+                <label for="1-2" class="form-check-label">1-2</label>
+            </div>
+            <div class="form-check me-2">
+                <input type="radio" id="3-4" name="range" class="form-check-input">
+                <label for="3-4" class="form-check-label">3-4</label>
+            </div>
+            <div class="form-check me-2">
+                <input type="radio" id="5-6" name="range" class="form-check-input">
+                <label for="5-6" class="form-check-label">5-6</label>
+            </div>
+            
+            <select id="bet-amount-range" class="form-select w-auto">
+                <option selected value="0">Select a bet amount</option>
+                <option value="10">$10</option>
+                <option value="20">$20</option>
+                <option value="30">$30</option>
+            </select>
+        </div>
+    </div>
+    <!-- new game button -->
+    <div>
+        <button type="button" id="play-button" class="btn btn-outline-primary">Play</button>
+        <button type="button" id="new-game-button" class="btn btn-outline-danger">New Game</button>
+    </div>
+</form>
